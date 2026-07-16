@@ -1,0 +1,12 @@
+# Bỏ qua tất cả các file thực thi không có đuôi (thường tạo ra trên Linux/macOS sau khi compile C++)
+# Đây chính là file "Ex10" của bạn
+*
+!*.*
+
+# Bỏ qua các file thực thi có đuôi của Windows (nếu sau này bạn có dùng Windows)
+*.exe
+
+# Bỏ qua các file object sinh ra trong quá trình biên dịch
+*.o
+*.obj
+*.out
