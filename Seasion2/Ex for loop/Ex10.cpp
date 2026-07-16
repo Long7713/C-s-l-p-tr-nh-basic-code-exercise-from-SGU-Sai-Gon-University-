@@ -10,7 +10,7 @@ int main()
     for(int i=1;i<=n;i++)
         {
         Sa+=i*(i+1)*(i+2);
-        Sb+=2+2*i;
+        Sb+=2*i;
         }
 
         cout<<"Dap an cau a:"<<Sa<<endl;
