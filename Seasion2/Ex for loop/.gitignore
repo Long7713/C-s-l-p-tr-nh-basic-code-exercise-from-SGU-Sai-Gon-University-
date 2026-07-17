@@ -9,4 +9,4 @@
 # Bỏ qua các file object sinh ra trong quá trình biên dịch
 *.o
 *.obj
-*.out
+*.outS
